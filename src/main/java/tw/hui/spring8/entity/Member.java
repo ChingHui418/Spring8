@@ -11,7 +11,6 @@ import lombok.Data;
 @Table(name = "member")
 @Data
 public class Member {
-	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Integer id;
